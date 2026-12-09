@@ -120,6 +120,28 @@
       ]
     }
   },
+  "moleditpy_cell_editor": {
+    "files": {
+      "release_common.py": "scripts/release_common.py"
+    },
+    "release_config": {
+      "source": "cell_editor/__init__.py",
+      "title": "Cell Editor",
+      "package": "cell_editor",
+      "archive": "cell_editor_{version}.zip",
+      "assets": [
+        "cell_editor_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    }
+  },
   "moleditpy_cif_viewer": {
     "files": {
       "update_zenodo.py": "scripts/update_zenodo.py",
