@@ -23,7 +23,8 @@
       ],
       "exclude": [
         "*/__pycache__/*",
-        "*/.git/*"
+        "*/.git/*",
+        "*/.settings-*.tmp"
       ]
     }
   },
@@ -337,7 +338,10 @@
       ],
       "include": [
         "README.md",
-        "LICENSE"
+        "LICENSE",
+        "LICENSING.md",
+        "scripts/build_reference.py",
+        "scripts/benchmark_reference.py"
       ],
       "exclude": [
         "*/__pycache__/*",
@@ -798,7 +802,8 @@
       ],
       "include": [
         "README.md",
-        "LICENSE"
+        "LICENSE",
+        "LICENSING.md"
       ],
       "exclude": [
         "*/__pycache__/*",
@@ -829,6 +834,553 @@
         "*/.git/*",
         "*/settings.json",
         "*/settings.tmp"
+      ]
+    }
+  },
+  "moleditpy_atom_index_mapper": {
+    "files": {
+      "release_common.py": "scripts/release_common.py"
+    },
+    "release_config": {
+      "source": "atom_index_mapper/__init__.py",
+      "title": "Atom Index Mapper",
+      "package": "atom_index_mapper",
+      "archive": "atom_index_mapper_{version}.zip",
+      "assets": [
+        "atom_index_mapper_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md",
+        "docs/MANUAL.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    }
+  },
+  "moleditpy_encrypted_project_pro": {
+    "files": {
+      "release_common.py": "scripts/release_common.py"
+    },
+    "release_config": {
+      "source": "encrypted_project_pro/__init__.py",
+      "title": "Encrypted Project Pro",
+      "package": "encrypted_project_pro",
+      "archive": "encrypted_project_pro_{version}.zip",
+      "assets": [
+        "encrypted_project_pro_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md",
+        "SECURITY.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    }
+  },
+  "moleditpy_energy_diagram": {
+    "files": {
+      "release_common.py": "scripts/release_common.py"
+    },
+    "release_config": {
+      "source": "energy_diagram/__init__.py",
+      "title": "Reaction Energy Diagram",
+      "package": "energy_diagram",
+      "archive": "energy_diagram_{version}.zip",
+      "assets": [
+        "energy_diagram_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    }
+  },
+  "moleditpy_force_field_builder": {
+    "files": {
+      "release_common.py": "scripts/release_common.py"
+    },
+    "release_config": {
+      "source": "force_field_builder/__init__.py",
+      "title": "Force Field Builder",
+      "package": "force_field_builder",
+      "archive": "force_field_builder_{version}.zip",
+      "assets": [
+        "force_field_builder_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    }
+  },
+  "moleditpy_gamess_input_generator_pro": {
+    "files": {
+      "update_zenodo.py": "scripts/update_zenodo.py",
+      "release_common.py": "scripts/release_common.py"
+    },
+    "zenodo_config": {
+      "deposition_id": ""
+    },
+    "release_config": {
+      "source": "gamess_input_generator_pro/__init__.py",
+      "title": "GAMESS Input Generator Pro",
+      "package": "gamess_input_generator_pro",
+      "archive": "gamess_input_generator_pro_{version}.zip",
+      "assets": [
+        "gamess_input_generator_pro_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    }
+  },
+  "moleditpy_gamess_result_analyzer": {
+    "files": {
+      "update_zenodo.py": "scripts/update_zenodo.py",
+      "release_common.py": "scripts/release_common.py"
+    },
+    "zenodo_config": {
+      "deposition_id": ""
+    },
+    "release_config": {
+      "source": "gamess_result_analyzer/__init__.py",
+      "title": "GAMESS Result Analyzer",
+      "package": "gamess_result_analyzer",
+      "archive": "gamess_result_analyzer_{version}.zip",
+      "assets": [
+        "gamess_result_analyzer_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    }
+  },
+  "moleditpy_gaussian_result_analyzer": {
+    "files": {
+      "update_zenodo.py": "scripts/update_zenodo.py",
+      "release_common.py": "scripts/release_common.py"
+    },
+    "zenodo_config": {
+      "deposition_id": ""
+    },
+    "release_config": {
+      "source": "gaussian_result_analyzer/__init__.py",
+      "title": "Gaussian Result Analyzer",
+      "package": "gaussian_result_analyzer",
+      "archive": "gaussian_result_analyzer_{version}.zip",
+      "assets": [
+        "gaussian_result_analyzer_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    }
+  },
+  "moleditpy_gltf_exporter": {
+    "files": {
+      "release_common.py": "scripts/release_common.py"
+    },
+    "release_config": {
+      "source": "gltf_exporter/__init__.py",
+      "title": "glTF Exporter",
+      "package": "gltf_exporter",
+      "archive": "gltf_exporter_{version}.zip",
+      "assets": [
+        "gltf_exporter_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    }
+  },
+  "moleditpy_gromacs_input_generator": {
+    "files": {
+      "materialize_shared.py": "scripts/materialize_shared.py",
+      "release_common.py": "scripts/release_common.py"
+    },
+    "release_config": {
+      "source": "gromacs_input_generator/__init__.py",
+      "title": "GROMACS Input Generator",
+      "package": "gromacs_input_generator",
+      "archive": "gromacs_input_generator_{version}.zip",
+      "assets": [
+        "gromacs_input_generator_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    },
+    "materialize_config": {
+      "package": "gromacs_input_generator",
+      "files": [
+        "cell_model.py",
+        "elements.py",
+        "cell_preview.py",
+        "structure_panel.py"
+      ]
+    }
+  },
+  "moleditpy_homa_analyzer": {
+    "files": {
+      "release_common.py": "scripts/release_common.py"
+    },
+    "release_config": {
+      "source": "homa_analyzer/__init__.py",
+      "title": "HOMA Analyzer",
+      "package": "homa_analyzer",
+      "archive": "homa_analyzer_{version}.zip",
+      "assets": [
+        "homa_analyzer_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    }
+  },
+  "moleditpy_lammps_input_generator": {
+    "files": {
+      "materialize_shared.py": "scripts/materialize_shared.py",
+      "release_common.py": "scripts/release_common.py"
+    },
+    "release_config": {
+      "source": "lammps_input_generator/__init__.py",
+      "title": "LAMMPS Input Generator",
+      "package": "lammps_input_generator",
+      "archive": "lammps_input_generator_{version}.zip",
+      "assets": [
+        "lammps_input_generator_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    },
+    "materialize_config": {
+      "package": "lammps_input_generator",
+      "files": [
+        "cell_model.py",
+        "elements.py"
+      ]
+    }
+  },
+  "moleditpy_large_system_viewer": {
+    "files": {
+      "release_common.py": "scripts/release_common.py"
+    },
+    "release_config": {
+      "source": "large_system_viewer/__init__.py",
+      "title": "Large System Viewer",
+      "package": "large_system_viewer",
+      "archive": "large_system_viewer_{version}.zip",
+      "assets": [
+        "large_system_viewer_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    }
+  },
+  "moleditpy_md_system_builder": {
+    "files": {
+      "release_common.py": "scripts/release_common.py",
+      "materialize_shared.py": "scripts/materialize_shared.py"
+    },
+    "release_config": {
+      "source": "md_system_builder/__init__.py",
+      "title": "MD System Builder",
+      "package": "md_system_builder",
+      "archive": "md_system_builder_{version}.zip",
+      "assets": [
+        "md_system_builder_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    },
+    "materialize_config": {
+      "package": "md_system_builder",
+      "files": [
+        "cell_model.py",
+        "elements.py",
+        "cell_preview.py"
+      ]
+    }
+  },
+  "moleditpy_md_trajectory_viewer": {
+    "files": {
+      "release_common.py": "scripts/release_common.py"
+    },
+    "release_config": {
+      "source": "md_trajectory_viewer/__init__.py",
+      "title": "MD Trajectory Viewer",
+      "package": "md_trajectory_viewer",
+      "archive": "md_trajectory_viewer_{version}.zip",
+      "assets": [
+        "md_trajectory_viewer_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    }
+  },
+  "moleditpy_molden_analyzer": {
+    "files": {
+      "release_common.py": "scripts/release_common.py"
+    },
+    "release_config": {
+      "source": "molden_analyzer/__init__.py",
+      "title": "Molden Analyzer",
+      "package": "molden_analyzer",
+      "archive": "molden_analyzer_{version}.zip",
+      "assets": [
+        "molden_analyzer_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    }
+  },
+  "moleditpy_openbabel_converter": {
+    "files": {
+      "release_common.py": "scripts/release_common.py"
+    },
+    "release_config": {
+      "source": "openbabel_converter/__init__.py",
+      "title": "OpenBabel Conversion Tool",
+      "package": "openbabel_converter",
+      "archive": "openbabel_converter_{version}.zip",
+      "assets": [
+        "openbabel_converter_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "LICENSING.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    }
+  },
+  "moleditpy_openmm_script_generator": {
+    "files": {
+      "materialize_shared.py": "scripts/materialize_shared.py",
+      "release_common.py": "scripts/release_common.py"
+    },
+    "release_config": {
+      "source": "openmm_script_generator/__init__.py",
+      "title": "OpenMM Script Generator",
+      "package": "openmm_script_generator",
+      "archive": "openmm_script_generator_{version}.zip",
+      "assets": [
+        "openmm_script_generator_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    },
+    "materialize_config": {
+      "package": "openmm_script_generator",
+      "files": [
+        "cell_model.py",
+        "elements.py",
+        "cell_preview.py",
+        "structure_panel.py"
+      ]
+    }
+  },
+  "moleditpy_paste_3d_to_powerpoint": {
+    "files": {
+      "release_common.py": "scripts/release_common.py"
+    },
+    "release_config": {
+      "source": "paste_3d_to_powerpoint/__init__.py",
+      "title": "Paste 3D to PowerPoint",
+      "package": "paste_3d_to_powerpoint",
+      "archive": "paste_3d_to_powerpoint_{version}.zip",
+      "assets": [
+        "paste_3d_to_powerpoint_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    }
+  },
+  "moleditpy_pmeff26-plugin": {
+    "files": {
+      "release_common.py": "scripts/release_common.py"
+    },
+    "release_config": {
+      "source": "pmeff26_plugin/__init__.py",
+      "title": "PMEFF26 Plugin",
+      "package": "pmeff26_plugin",
+      "archive": "pmeff26_plugin_{version}.zip",
+      "assets": [
+        "pmeff26_plugin_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*",
+        "*/settings.json"
+      ]
+    }
+  },
+  "moleditpy_project_notes": {
+    "files": {
+      "release_common.py": "scripts/release_common.py"
+    },
+    "release_config": {
+      "source": "project_notes.py",
+      "title": "Project Notes",
+      "assets": [
+        "project_notes.py",
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md"
+      ]
+    }
+  },
+  "moleditpy_trajectory_analysis": {
+    "files": {
+      "release_common.py": "scripts/release_common.py"
+    },
+    "release_config": {
+      "source": "trajectory_analysis/__init__.py",
+      "title": "Trajectory Analysis",
+      "package": "trajectory_analysis",
+      "archive": "trajectory_analysis_{version}.zip",
+      "assets": [
+        "trajectory_analysis_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
       ]
     }
   }
