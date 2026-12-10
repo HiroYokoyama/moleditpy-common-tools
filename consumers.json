@@ -1427,5 +1427,42 @@
         "*/.git/*"
       ]
     }
+  },
+  "moleditpy_quantum_espresso_result_analyzer": {
+    "files": {
+      "materialize_shared.py": "scripts/materialize_shared.py",
+      "release_common.py": "scripts/release_common.py",
+      "update_zenodo.py": "scripts/update_zenodo.py"
+    },
+    "materialize_config": {
+      "package": "quantum_espresso_result_analyzer",
+      "files": [
+        "cell_model.py",
+        "elements.py",
+        "cell_preview.py"
+      ]
+    },
+    "zenodo_config": {
+      "deposition_id": ""
+    },
+    "release_config": {
+      "source": "quantum_espresso_result_analyzer/__init__.py",
+      "title": "Quantum ESPRESSO Result Analyzer",
+      "package": "quantum_espresso_result_analyzer",
+      "archive": "quantum_espresso_result_analyzer_{version}.zip",
+      "assets": [
+        "quantum_espresso_result_analyzer_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    }
   }
 }
