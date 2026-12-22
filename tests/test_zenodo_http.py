@@ -42,6 +42,7 @@ class FakeZenodo:
         # "list" is what production returns; "dict" is the documented RDM shape.
         self.files_shape = files_shape
         self.calls = []  # (method, url)
+        self.timeouts = []  # of the same requests
         self.put_metadata = None
         self.registered = None
         self.published = False
@@ -126,6 +127,7 @@ class FakeZenodo:
         raise AssertionError(f"unexpected request: {method} {url}")
 
     def urlopen(self, request, *args, **kwargs):
+        self.timeouts.append(kwargs.get("timeout"))
         payload = self.handle(request)
         if not isinstance(payload, bytes):
             payload = json.dumps(payload).encode()
@@ -204,6 +206,24 @@ class TestRetryAgainstAPopulatedDraft(ZenodoScriptTestCase):
         self.assertEqual(
             fake.registered, [{"key": "app.zip"}, {"key": "source.tar.gz"}]
         )
+
+    def test_the_archive_of_an_abandoned_version_is_removed(self):
+        fake = FakeZenodo(draft_entries={"app_1.1.0.zip": {"key": "app_1.1.0.zip"}})
+        self.run_script(
+            fake,
+            argv_extra=["--publish"],
+            files=("dist/app_1.2.0.zip", "dist/source.tar.gz"),
+        )
+        deletes = [url for method, url in fake.calls if method == "DELETE"]
+        self.assertEqual(deletes, [f"{DRAFT_FILES}/app_1.1.0.zip"])
+        self.assertTrue(fake.published)
+
+    def test_only_file_contents_get_the_long_timeout(self):
+        fake = FakeZenodo()
+        self.run_script(fake)
+        for (method, url), timeout in zip(fake.calls, fake.timeouts):
+            upload = method == "PUT" and url.endswith("/content")
+            self.assertEqual(timeout, 900 if upload else 60, url)
 
     def test_deletion_precedes_registration(self):
         fake = FakeZenodo(draft_entries={"app.zip": {"key": "app.zip"}})

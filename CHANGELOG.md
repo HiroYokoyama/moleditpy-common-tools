@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- Allow 15 minutes for each Zenodo file upload instead of 60 seconds; a 45 MB source archive timed out.
+- Remove the archive of another version left in an unpublished draft (`app_1.1.0.zip` when uploading `app_1.2.0.zip`), so it is not published with this one. Unrelated files stay.
+
 ## 1.0.0
 
 - Establish versioned canonical Zenodo, plugin release and materialization tools with pinned consumer provenance.

@@ -1,6 +1,6 @@
 # MoleditPy Common Tools
 
-Version **1.0.0**. Canonical development and release scripts for the MoleditPy ecosystem.
+Version **1.0.1**. Canonical development and release scripts for the MoleditPy ecosystem.
 These tools are copied into consumer repositories; installed plugins require no new dependency.
 
 - `scripts/update_zenodo.py`: native RDM metadata, version history, checksums and draft recovery. Consumer `scripts/zenodo-config.json` supplies published record IDs. Sandbox uses a separate configured ID or explicit CLI override.
