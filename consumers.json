@@ -1464,5 +1464,118 @@
         "*/.git/*"
       ]
     }
+  },
+  "moleditpy_aimnet2_calculator": {
+    "files": {
+      "update_zenodo.py": "scripts/update_zenodo.py",
+      "release_common.py": "scripts/release_common.py"
+    },
+    "zenodo_config": {
+      "deposition_id": 25275658
+    },
+    "release_config": {
+      "source": "aimnet2_calculator/__init__.py",
+      "title": "AIMNet2 Calculator",
+      "package": "aimnet2_calculator",
+      "archive": "aimnet2_calculator_{version}.zip",
+      "assets": [
+        "aimnet2_calculator_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    }
+  },
+  "moleditpy_nmr_2d_predictor_nmrshiftdb2": {
+    "files": {
+      "release_common.py": "scripts/release_common.py"
+    },
+    "release_config": {
+      "source": "nmr_2d_predictor_nmrshiftdb2/__init__.py",
+      "title": "NMR 2D Predictor (nmrshiftdb2)",
+      "package": "nmr_2d_predictor_nmrshiftdb2",
+      "archive": "nmr_2d_predictor_nmrshiftdb2_{version}.zip",
+      "assets": [
+        "nmr_2d_predictor_nmrshiftdb2_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "LICENSING.md",
+        "scripts/build_reference.py"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    }
+  },
+  "moleditpy_orbmol_calculator": {
+    "files": {
+      "update_zenodo.py": "scripts/update_zenodo.py",
+      "release_common.py": "scripts/release_common.py"
+    },
+    "zenodo_config": {
+      "deposition_id": 25275686
+    },
+    "release_config": {
+      "source": "orbmol_calculator/__init__.py",
+      "title": "OrbMol Calculator",
+      "package": "orbmol_calculator",
+      "archive": "orbmol_calculator_{version}.zip",
+      "assets": [
+        "orbmol_calculator_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    }
+  },
+  "moleditpy_vasp_result_analyzer": {
+    "files": {
+      "materialize_shared.py": "scripts/materialize_shared.py",
+      "release_common.py": "scripts/release_common.py",
+      "update_zenodo.py": "scripts/update_zenodo.py"
+    },
+    "materialize_config": {
+      "package": "vasp_result_analyzer",
+      "files": [
+        "cell_model.py",
+        "elements.py",
+        "cell_preview.py"
+      ]
+    },
+    "zenodo_config": {
+      "deposition_id": ""
+    },
+    "release_config": {
+      "source": "vasp_result_analyzer/__init__.py",
+      "title": "VASP Result Analyzer",
+      "package": "vasp_result_analyzer",
+      "archive": "vasp_result_analyzer_{version}.zip",
+      "assets": [
+        "vasp_result_analyzer_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    }
   }
 }
