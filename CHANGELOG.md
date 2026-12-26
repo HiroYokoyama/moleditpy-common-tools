@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0
+
+- Add the stylesheet of the plugin page sites (`site/plugin-docs.css`) and `tools/sync_site.py`, which copies it into the plugin repositories with a lock file of its own.
+
 ## 1.0.1
 
 - Allow 15 minutes for each Zenodo file upload instead of 60 seconds; a 45 MB source archive timed out.
