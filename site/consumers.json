@@ -2,6 +2,7 @@
   "moleditpy-mcp_server",
   "moleditpy-private-plugin-installer-template",
   "moleditpy_3d-molecule-on-2d",
+  "moleditpy_aim_analyzer",
   "moleditpy_cell_editor",
   "moleditpy_cif_viewer",
   "moleditpy_gamess_input_generator_pro",

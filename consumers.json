@@ -91,6 +91,30 @@
       ]
     }
   },
+  "moleditpy_aim_analyzer": {
+    "files": {
+      "release_common.py": "scripts/release_common.py"
+    },
+    "release_config": {
+      "source": "aim_analyzer/__init__.py",
+      "title": "AIM Analyzer",
+      "package": "aim_analyzer",
+      "archive": "aim_analyzer_{version}.zip",
+      "assets": [
+        "aim_analyzer_{version}.zip"
+      ],
+      "include": [
+        "README.md",
+        "LICENSE",
+        "COPYING",
+        "LICENSING.md"
+      ],
+      "exclude": [
+        "*/__pycache__/*",
+        "*/.git/*"
+      ]
+    }
+  },
   "moleditpy_auto_rotator": {
     "files": {
       "release_common.py": "scripts/release_common.py"
