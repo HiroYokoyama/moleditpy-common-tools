@@ -13,7 +13,7 @@
   "moleditpy_large_system_viewer",
   "moleditpy_md_system_builder",
   "moleditpy_molden_analyzer",
-  "moleditpy_multiwfn_wrapper",
+  "moleditpy_multiwfn_console",
   "moleditpy_nics_placer",
   "moleditpy_orca_input_generator_pro",
   "moleditpy_orca_nics_analyzer",
