@@ -2,9 +2,9 @@ name: Common tools
 on:
   push:
     branches: [main]
-    paths: ['scripts/**', 'tests/**', 'tools/**', '.github/workflows/ci.yml', 'VERSION', 'ruff.toml']
+    paths: ['scripts/**', 'site/**', 'tests/**', 'tools/**', '.github/workflows/ci.yml', 'VERSION', 'ruff.toml']
   pull_request:
-    paths: ['scripts/**', 'tests/**', 'tools/**', '.github/workflows/ci.yml', 'VERSION', 'ruff.toml']
+    paths: ['scripts/**', 'site/**', 'tests/**', 'tools/**', '.github/workflows/ci.yml', 'VERSION', 'ruff.toml']
   workflow_dispatch:
 permissions:
   contents: read
